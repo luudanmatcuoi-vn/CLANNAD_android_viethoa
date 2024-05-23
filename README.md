@@ -61,6 +61,7 @@ Video hướng dẫn : https://youtu.be/kFRp3Is5EFw
     - Giải nén :penguin:
 - Bước 2: cài đặt giả lập
   - Cài đặt app giả lập rlvm: [link](https://m.apkpure.com/vn/rlvm/is.xyz.rlvm)
+  - ( Với những máy android 14 hoặc mới hơn sẽ không cài đặt trực tiếp được mà phải thông qua adb -->  [hướng dẫn tiếng anh](https://liliputing.com/how-to-install-old-apps-on-android-14/#:~:text=Download%20and%20install%20your%20old%20Android%20app&text=Run%20the%20following%20command%20in,apk) hoặc làm theo [hướng dẫn tiếng việt](https://quantrimang.com/cong-nghe/cai-dat-ung-dung-android-qua-adb-195138) với lệnh cài đặt : `adb install --bypass-low-target-sdk-block file.apk` )
   - Mở app rlvm rồi tắt
   - Sao chép và ghi đè file `DroidSansFallbackFull.ttf` vào thư mục `Android/data/is.xyz.rlvm/files` trong điện thoại.
   - Mở app rlvm, đến thư mục game và chiến thôi.
